@@ -1,6 +1,6 @@
 # Bioregional Finance Wiki — index
 
-20 public page(s).
+21 public page(s).
 
 - [About the Bioregional Finance Wiki](about.md) — What this wiki covers, who keeps it, how it is made, and how to suggest a source.
 - [The Believed Law of Financial Returns (Seefeld, 2026)](believed-law-of-financial-returns-summary.md) — A short essay arguing that financial return is an inherited design choice, and that willing capital lacks the financial architecture to reach resilient places.
@@ -18,6 +18,7 @@
 - [BFF Discovery Arc 3: Risk and Value Sharing](discovery-arc-3-risk-value-sharing-summary.md) — A provocation paper proposing that a bioregional portfolio pool risk and circulate value among its projects, with investors and the wider bioregion inside the design.
 - [BFF Discovery Arc 4: Multi-Capital Returns](discovery-arc-4-multi-capital-returns-summary.md) — A provocation paper arguing that every allocation of capital yields returns across many capitals, and that place-based resilience is the return that holds the others together.
 - [The 5 Options of Our Time (Seefeld, 2026)](five-options-of-our-time-summary.md) — Leon Seefeld's short essay setting out a 5-Options Framework and arguing that resilience may shift the frame of today's political and financial debates.
+- [Funding Governance for Systemic Transformation (r3.0 Blueprint 8, 2022)](r3-blueprint-8-funding-governance-summary.md) — r3.0's 2022 Blueprint arguing that money for regeneration needs regenerative ways of deciding where it goes, with 16 draft patterns, case studies and a bioregional inquiry.
 - [Relationalized Finance (Bollier and Hulst, 2025)](relationalized-finance-summary.md) — An essay proposing noncapitalist, commons-based finance for bioregions, built around a regrantor fund that shields commons from the extractive demands of capital.
 - [RZ Studio (rz.capital)](rz-capital-summary.md) — The website of RZ Studio, which builds place-based capital allocation capacity with bioregional partners and sets out positions on returns, risk and security.
 - [SI-SF: System Investing and System Finance (Codex 25)](si-sf-codex-25-summary.md) — A Dm Capital Systems report setting out a vocabulary and frameworks for financing whole systems, from value structuring and capital stacks to governance functions.

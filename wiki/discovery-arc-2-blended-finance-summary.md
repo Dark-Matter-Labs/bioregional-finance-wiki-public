@@ -5,7 +5,7 @@ description: A provocation paper arguing that grant capital in bioregional finan
 status: draft
 confidence: medium
 validation: machine
-timestamp: 2026-10-09
+timestamp: 2026-12-01
 licence: CC BY-SA 4.0
 tags: [bioregional-financing-facilities, discovery-arcs, blended-finance, catalytic-capital, de-risking, grant-capital, provocation-paper]
 sources: []
@@ -40,3 +40,4 @@ The paper admits it takes a deliberately one-sided stance. Its final note restat
 - [[BFF Discovery Arc 4: Multi-Capital Returns]] widens what counts as a return, which would change what "de-risking" protects (synthesis).
 - [[BioFi Deep Dive: bioregional financing facilities in Europe]] says this arc is developing a replicable capital stack model for other facilities.
 - [[Bioregional Financing Facilities (book, 2024)]] sets out the facility model whose capital stack this arc questions.
+- [[Funding Governance for Systemic Transformation (r3.0 Blueprint 8, 2022)]] makes a related case from philanthropy: fund the process and learning, not only outcomes (synthesis).

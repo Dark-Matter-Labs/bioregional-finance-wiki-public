@@ -5,7 +5,7 @@ description: A provocation paper asking how bioregional financing facilities can
 status: draft
 confidence: medium
 validation: machine
-timestamp: 2026-10-09
+timestamp: 2026-12-01
 licence: CC BY-SA 4.0
 tags: [bioregional-financing-facilities, discovery-arcs, capital-allocation, governance, participatory-finance, provocation-paper]
 sources: []
@@ -39,3 +39,4 @@ The paper sets the standard nine-phase investment process beside a proposed rege
 - [[BFF Discovery Arc 4: Multi-Capital Returns]] develops the "multi-capital target returns" that Arc 1 puts into the mandate-sensing phase (raw/[public]_v3_BFF Allocation Decision Governance_DiscoveryArc#1_28.01.2026.pdf, page 13) (synthesis).
 - [[The Bioregional Health Framework]] supplies the definition of health that Arc 1 makes the test of every allocation decision (synthesis).
 - [[BioFi Deep Dive: bioregional financing facilities in Europe]] presents the four arcs as one Bioregional Weaving Labs programme. It says Arc 1 governance is being tested across three BFF prototypes.
+- [[Funding Governance for Systemic Transformation (r3.0 Blueprint 8, 2022)]] argued in 2022 that funders should share authority with those most affected. Arc 1 designs one way to do that inside a facility (synthesis).

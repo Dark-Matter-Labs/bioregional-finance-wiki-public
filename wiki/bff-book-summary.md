@@ -5,7 +5,7 @@ description: A 2024 book proposing Bioregional Financing Facilities, place-gover
 status: draft
 confidence: medium
 validation: machine
-timestamp: 2026-10-09
+timestamp: 2026-12-01
 licence: CC BY-SA 4.0
 tags: [bioregional-financing-facilities, bioregional-finance, systemic-investing, integrated-capital, governance, regenerative-economy, dark-matter-labs]
 sources: []
@@ -41,3 +41,4 @@ The book is open about what it leaves unsettled. It says "a full exploration of 
 - [[SI-SF: System Investing and System Finance (Codex 25)]] sets out the systemic investing that this book's portfolios build on (synthesis).
 - [[BioFi Deep Dive: bioregional financing facilities in Europe]] surveys BFF work in Europe, where this book's template meets practice (synthesis).
 - [[Bioregioning Tayside: the BFF page and interviews]] covers BFF work in Tayside, a bioregion this book lists among its examples (raw/Bioregional Financing Facilities – Reimagining Finance to Regenerate Our Planet_compressed.pdf, p. 39).
+- [[Funding Governance for Systemic Transformation (r3.0 Blueprint 8, 2022)]] is an earlier call for place-based, shared decisions over funding. Its bioregions chapter asks for a trusted local convenor and linked projects, close to this book's facility (synthesis).
