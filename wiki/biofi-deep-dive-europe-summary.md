@@ -5,7 +5,7 @@ description: A September 2026 slide deck for the BioFi community of practice tak
 status: draft
 confidence: medium
 validation: machine
-timestamp: 2026-10-09
+timestamp: 2026-12-15
 licence: CC BY-SA 4.0
 tags: [bioregional-financing-facilities, europe, field-review, discovery-arcs, capabilities, slide-deck]
 sources: []
@@ -41,3 +41,4 @@ The deck is frank about the gap between interest and delivery. People voice a hi
 - [[Tay Bioregion Stocktake and Gap Analysis (2025)]] is an applied example of the stocktake method listed on slide 11 (synthesis).
 - [[The BFF Pattern Cards]] and [[RZ Studio (rz.capital)]] are two of the tools the deck points to on slides 13 and 14.
 - [[The Bioregional Health Framework]] is the measurement work behind the health metrics on slide 12 (synthesis).
+- [[Money as a Claim on Future Energy (Johar, 2025)]] offers a reason security spending grows: as energy tightens, continuity becomes the scarce good (synthesis).

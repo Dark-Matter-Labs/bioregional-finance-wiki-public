@@ -5,7 +5,7 @@ description: An essay proposing noncapitalist, commons-based finance for bioregi
 status: draft
 confidence: medium
 validation: machine
-timestamp: 2026-12-01
+timestamp: 2026-12-15
 licence: CC BY-SA 4.0
 tags: [relationalized-finance, commons, bioregioning, noncapitalist-finance, regrantor-fund, transvestment, bff]
 sources: []
@@ -41,3 +41,4 @@ The central proposal is a regrantor fund, one possible form of bioregional finan
 - [[BFF Discovery Arc 1: Allocation Decision Governance]]: regrantor trustees, flow funding and peer certification each answer who decides allocation (synthesis).
 - [[BFF Discovery Arc 4: Multi-Capital Returns]]: the essay doubts that living value should be measured as returns at all. That challenges multi-capital accounting (synthesis).
 - [[Funding Governance for Systemic Transformation (r3.0 Blueprint 8, 2022)]] shares the critique of markets and philanthropy and the turn to commons. It works from inside philanthropy rather than outside capital (synthesis).
+- [[Towards Multivalent Currencies (Dark Matter Labs, 2023–2024)]] also refuses to price living value, under the principle "quantify rather than price", but relies on measurement and tokens (synthesis).

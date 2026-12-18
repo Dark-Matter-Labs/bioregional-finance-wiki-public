@@ -5,7 +5,7 @@ description: An essay arguing that bioregioning is strategic infrastructure for 
 status: draft
 confidence: medium
 validation: machine
-timestamp: 2026-10-09
+timestamp: 2026-12-15
 licence: CC BY-SA 4.0
 tags: [bioregioning, degenerative-volatility, optionality, foundational-economies, security-economics, resilience, europe]
 sources: []
@@ -41,3 +41,4 @@ The essay then turns to finance. The stability of returns depends more and more 
 - [[Bioregioning Through Bindings (Johar, 2026)]] shares the image of a future narrowing into a corridor of necessity, but questions boundary-first definitions of a bioregion (synthesis).
 - [[The Bioregional Health Framework]] supports the Bioregional Observatories this essay names as stewardship institutions (synthesis).
 - [[Bioregional Financing Facilities (book, 2024)]] sets out the financing institution the essay names on its last page.
+- [[Money as a Claim on Future Energy (Johar, 2025)]] reads money as a claim on future energy and forecasts a growing security economy, close to this essay's frame (synthesis).

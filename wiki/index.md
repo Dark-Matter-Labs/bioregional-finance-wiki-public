@@ -1,6 +1,6 @@
 # Bioregional Finance Wiki — index
 
-21 public page(s).
+23 public page(s).
 
 - [About the Bioregional Finance Wiki](about.md) — What this wiki covers, who keeps it, how it is made, and how to suggest a source.
 - [The Believed Law of Financial Returns (Seefeld, 2026)](believed-law-of-financial-returns-summary.md) — A short essay arguing that financial return is an inherited design choice, and that willing capital lacks the financial architecture to reach resilient places.
@@ -18,6 +18,8 @@
 - [BFF Discovery Arc 3: Risk and Value Sharing](discovery-arc-3-risk-value-sharing-summary.md) — A provocation paper proposing that a bioregional portfolio pool risk and circulate value among its projects, with investors and the wider bioregion inside the design.
 - [BFF Discovery Arc 4: Multi-Capital Returns](discovery-arc-4-multi-capital-returns-summary.md) — A provocation paper arguing that every allocation of capital yields returns across many capitals, and that place-based resilience is the return that holds the others together.
 - [The 5 Options of Our Time (Seefeld, 2026)](five-options-of-our-time-summary.md) — Leon Seefeld's short essay setting out a 5-Options Framework and arguing that resilience may shift the frame of today's political and financial debates.
+- [Money as a Claim on Future Energy (Johar, 2025)](money-as-a-claim-on-future-energy-summary.md) — Indy Johar's October 2025 essay treating money as a claim on future energy, inflation as energetic repricing, and proposing institutions that pace money to the build-out of firm, net energy.
+- [Towards Multivalent Currencies (Dark Matter Labs, 2023–2024)](multivalent-currencies-summary.md) — A four-part Dark Matter Labs blog series on why money drives the metacrisis, ten design principles for a regenerative monetary system, a scenario of bioregional banks, and a seven-stage prototype.
 - [Funding Governance for Systemic Transformation (r3.0 Blueprint 8, 2022)](r3-blueprint-8-funding-governance-summary.md) — r3.0's 2022 Blueprint arguing that money for regeneration needs regenerative ways of deciding where it goes, with 16 draft patterns, case studies and a bioregional inquiry.
 - [Relationalized Finance (Bollier and Hulst, 2025)](relationalized-finance-summary.md) — An essay proposing noncapitalist, commons-based finance for bioregions, built around a regrantor fund that shields commons from the extractive demands of capital.
 - [RZ Studio (rz.capital)](rz-capital-summary.md) — The website of RZ Studio, which builds place-based capital allocation capacity with bioregional partners and sets out positions on returns, risk and security.

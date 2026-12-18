@@ -5,7 +5,7 @@ description: A public set of 87 pattern cards, in seven types, for designing Bio
 status: draft
 confidence: medium
 validation: machine
-timestamp: 2026-10-09
+timestamp: 2026-12-15
 licence: CC BY-SA 4.0
 tags: [bff-pattern-cards, bioregional-financing-facilities, financial-instruments, governance-principles, capital-allocation, design-tools]
 sources: []
@@ -38,3 +38,4 @@ The set leans towards systemic finance (synthesis). Several cards describe portf
 - [[Bioregional Financing Facilities (book, 2024)]] sets out the facility model the cards break into parts (synthesis).
 - [[The Bioregional Health Framework]] relates to the Bioregional Health Metrics and Bioregional Observatory cards (synthesis).
 - [[Bioregioning as Critical Infrastructure (Seefeld, 2026)]] makes the security argument that motifs such as Ground Force Defence put into practice (synthesis).
+- [[Towards Multivalent Currencies (Dark Matter Labs, 2023–2024)]] imagines a bioregional bank in full: local currencies, and debt limited to the region's regenerative health (synthesis).
